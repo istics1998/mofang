@@ -1,0 +1,5 @@
+展示视频与截图由本机运行 bimanual-rubik 生成。
+源码：https://github.com/Leo-Mrl/bimanual-rubik
+提交：98500199e822741975fb651f665134b12f2b8260
+项目 Apache-2.0；Allegro 模型来自 MuJoCo Menagerie（SimLab BSD-2-Clause），魔方模型来自 Kevin Zakka（Apache-2.0）。
+素材不代表实机验证。视频文件名与画面说明标注倍速。

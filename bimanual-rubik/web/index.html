@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Two Hands, One Cube</title>
+  <meta name="description" content="Two simulated Allegro hands solve a Rubik's cube with learned policies (MuJoCo). Recorded solves, replayed in 3D.">
+  <style>
+    :root { --bg: #111317; --panel: #1b1e24; --text: #e4e6eb; --muted: #9aa0aa; --accent: #6ea8fe; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.45 system-ui, sans-serif; }
+    header { padding: 16px; max-width: 1100px; margin: 0 auto; }
+    h1 { font-size: 22px; margin: 0 0 4px; }
+    header p { margin: 0; color: var(--muted); }
+    main { max-width: 1100px; margin: 0 auto; padding: 0 16px 24px; }
+    #view { width: 100%; height: min(70vh, 640px); display: block; border-radius: 10px; background: #1a1c22; }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0; }
+    select, button { background: var(--panel); color: var(--text); border: 1px solid #333842; border-radius: 6px; padding: 6px 10px; font: inherit; }
+    button { cursor: pointer; }
+    #scrub { flex: 1 1 240px; accent-color: var(--accent); }
+    #caption { font-variant-numeric: tabular-nums; }
+    #scramble { color: var(--muted); font-family: ui-monospace, monospace; font-size: 13px; overflow-wrap: anywhere; }
+    footer { color: var(--muted); font-size: 13px; max-width: 1100px; margin: 0 auto; padding: 0 16px 24px; }
+    a { color: var(--accent); }
+  </style>
+  <script type="importmap">
+    { "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Two hands, one cube</h1>
+    <p>Two simulated Allegro hands solve a Rubik's cube in MuJoCo: a planner picks the moves,
+      learned policies turn, tip and (scripted) reseat the cube. Recorded solves, replayed in 3D;
+      drag to orbit.</p>
+  </header>
+  <main>
+    <canvas id="view"></canvas>
+    <div class="controls">
+      <select id="solve" aria-label="Solve"></select>
+      <button id="play">Pause</button>
+      <select id="speed" aria-label="Speed">
+        <option value="1">1x</option><option value="2">2x</option>
+        <option value="4" selected>4x</option><option value="8">8x</option><option value="16">16x</option>
+      </select>
+      <input id="scrub" type="range" min="0" step="0.04" aria-label="Time">
+    </div>
+    <div id="caption">loading…</div>
+    <div id="scramble"></div>
+  </main>
+  <footer>Code, models and training: bimanual-rubik (Apache-2.0).</footer>
+  <script type="module" src="viewer.js"></script>
+</body>
+</html>

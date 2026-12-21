@@ -1,0 +1,40 @@
+[project]
+name = "bimanual-rubik"
+version = "0.1.0"
+description = "Two Allegro hands solve a Rubik's cube in MuJoCo: a scripted teacher, imitation-learned command policies and a Kociemba planner, on CPU."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+dependencies = [
+    "mujoco==3.14.0",  # the teacher is tuned to this version's contact physics (3.17 breaks tips)
+    "numpy>=2.0",
+    "kociemba>=1.2",
+    "torch>=2.4",
+    "rsl-rl-lib>=5.5",
+    "tensordict>=0.14",
+    "pillow>=10",
+]
+
+[project.scripts]
+bimanual-rubik = "bimanual_rubik.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bimanual_rubik"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]  # (long comment and table lines read better whole)
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

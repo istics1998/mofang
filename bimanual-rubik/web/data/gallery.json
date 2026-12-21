@@ -1,0 +1,74 @@
+{
+ "target": [
+  -0.018260085476995168,
+  0.01490802837382144,
+  0.3778821545864003
+ ],
+ "camera": [
+  0.31796995415539786,
+  -0.3857953292961765,
+  0.5478415014926213
+ ],
+ "solves": [
+  {
+   "name": "20move_s62_r0",
+   "commands": 84,
+   "reseats": 26
+  },
+  {
+   "name": "20move_s62_r1",
+   "commands": 69,
+   "reseats": 15
+  },
+  {
+   "name": "20move_s62_r2",
+   "commands": 83,
+   "reseats": 29
+  },
+  {
+   "name": "20move_s62_r3",
+   "commands": 81,
+   "reseats": 27
+  },
+  {
+   "name": "20move_s62_r4",
+   "commands": 77,
+   "reseats": 21
+  },
+  {
+   "name": "20move_s62_r5",
+   "commands": 86,
+   "reseats": 32
+  },
+  {
+   "name": "20move_s62_r6",
+   "commands": 80,
+   "reseats": 26
+  },
+  {
+   "name": "20move_s62_r7",
+   "commands": 78,
+   "reseats": 30
+  },
+  {
+   "name": "20move_s62_r8",
+   "commands": 85,
+   "reseats": 29
+  },
+  {
+   "name": "20move_s62_r9",
+   "commands": 79,
+   "reseats": 27
+  },
+  {
+   "name": "20move_s62_r10",
+   "commands": 84,
+   "reseats": 33
+  },
+  {
+   "name": "20move_s62_r11",
+   "commands": 85,
+   "reseats": 31
+  }
+ ]
+}

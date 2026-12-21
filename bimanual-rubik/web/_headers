@@ -1,0 +1,8 @@
+# Solves and the model change only with a new export; the page and its scripts may change
+# with every deploy.
+/data/*
+  Cache-Control: public, max-age=86400
+/*.js
+  Cache-Control: no-cache
+/
+  Cache-Control: no-cache

@@ -1,0 +1,733 @@
+{
+  "source": "https://github.com/efrantar/rob-twophase",
+  "commit": "d245031257d52b2663c5790c5410ef30aefd775f",
+  "compile_flags": "-O3 -DAX -DQT",
+  "threads": 4,
+  "search_budget_ms": 10,
+  "cases": 101,
+  "all_verified": true,
+  "scramble": "B U B' R F D L2 D U' B2 U' F2 D2 R2 U' F' B F' R' L'",
+  "example": {
+    "facelets": "ULUFUBBFDLURFRBRUFURFDFUUDDRRBUDRBBDFDLFLLDLFBBLDBLRRL",
+    "solution": "(F2 B') U (F' B') D (R' L') (F' B) D' (F' B') U' (F B') L' B2 L2 F' U2",
+    "milliseconds": 10.14,
+    "axqt_length": 19,
+    "verified": true
+  },
+  "median_ms": 10.072,
+  "mean_ms": 10.08989108910891,
+  "min_ms": 10.034,
+  "max_ms": 10.205,
+  "p95_ms": 10.156,
+  "startup_and_batch_wall_seconds": 37.209,
+  "binary_sha256": "025253405daf7ecbc0388bd497cf2a08f98cbdbdebf42260200485f28740d0e3",
+  "results": [
+    {
+      "facelets": "ULUFUBBFDLURFRBRUFURFDFUUDDRRBUDRBBDFDLFLLDLFBBLDBLRRL",
+      "solution": "(F2 B') U (F' B') D (R' L') (F' B) D' (F' B') U' (F B') L' B2 L2 F' U2",
+      "milliseconds": 10.14,
+      "axqt_length": 19,
+      "verified": true
+    },
+    {
+      "facelets": "UDFUURRLDBFLURRDRUUFLLFRFDBRBRLDBUDLRBBFLBBUDDFFDBUFLL",
+      "solution": "(R L') F R B (U' D') (F' B') R D F R' D2 (F B') (U2 D2) F D2 (F' B') D2",
+      "milliseconds": 10.156,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "FBFFULLUBLFDURRRUBBBDDFRFRDDBBBDLLDUUUUDLLFDLRLRFBFRRU",
+      "solution": "(U' D2) F2 U' (F2 B2) D2 B R' D B (R' L) (F' B') U B D' (R' L') (U' D)",
+      "milliseconds": 10.065,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "DBUFUDUBRBRFFRFULBFUDUFRRRRDUBBDDLLDLDLLLFUDFRRFLBBLUB",
+      "solution": "(U D) F' D' (F2 B) L (F' B') D' R (U D') F' (U D) B2 (U D') F2 U' B2",
+      "milliseconds": 10.065,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "BRFUUFLLBURLLRBBURUFLDFBRRUDURDDLDLULBFULBBFFDDDRBFFDR",
+      "solution": "U' F' (R L) B D (R L') (U' D') (F' B) L' (U D') F' (U D) B2 D' B2 D (R2 L2) U'",
+      "milliseconds": 10.069,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "LRRFUBLRBRLFRRUURDDUUBFDBDFUBRDDFBLFULBFLURFLDBFLBULDD",
+      "solution": "U B2 U' B2 U B2 R2 U (F' B') D R' U F (U' D) F' (R' L') U'",
+      "milliseconds": 10.069,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "UFRRUUDLFLRBBRULBFBDUBFRDUDRBFDDDRLRLFLULLFRBUDBFBLUFD",
+      "solution": "(U' D') B (U' D') B U L F D (R L') D' B2 (R' L') D2 L B2 R' F2 (R L)",
+      "milliseconds": 10.071,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "LUBLULFBUFBLDRFRLBUDLRFFRFDDUBRDDLUUDFRBLDDUFUBBRBRRLF",
+      "solution": "D2 B' U2 B' (R2 L2) (F' B') L' (U D') (R2 L') F' U (F' B) R' F' U' R",
+      "milliseconds": 10.072,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "BBLBURUDBUFDDRFFRUBLLUFRFFDUURBDBDDLDURULLLLRFDRLBRFFB",
+      "solution": "(R2 L) (U2 D2) B2 (R2 L') B' (U D') (R L) U F' R (U' D) L' U (F' B) D",
+      "milliseconds": 10.068,
+      "axqt_length": 19,
+      "verified": true
+    },
+    {
+      "facelets": "FFUUUDRDDRRLDRUFBBDBBDFLBBRRLUFDRUBDDRFULFBLUFRLFBLLUL",
+      "solution": "(U' D') R2 U B2 U' R' B' (R L') F' (R L) (F B2) D (F' B') D' (R L) D",
+      "milliseconds": 10.068,
+      "axqt_length": 19,
+      "verified": true
+    },
+    {
+      "facelets": "UUDLULDDFRBBURDUDLBFDRFFRRBUFLLDBRBDFFLDLUUUBRBLRBLFRF",
+      "solution": "(F' B') (U2 D2) B' L2 F U2 F L' B (R' L) (F B) L (U D) (F B) (U' D) (R L) U' R'",
+      "milliseconds": 10.069,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "RFLDUFLDURRBBRDURRULFBFLDUBLFLLDUBDDDRFBLUUUFDLFBBRBFR",
+      "solution": "F' (U' D) F (R L') (U' D') B (R' L') U R' (U' D) R' (U D) F' U2 (F B') U2 F",
+      "milliseconds": 10.066,
+      "axqt_length": 19,
+      "verified": true
+    },
+    {
+      "facelets": "FRBUUUFUDBFLRRBRRFURLLFFRDBBFULDBFDLRBRDLFUUDUDDLBBDLL",
+      "solution": "B L' B R F' D' (R' L) D F (U D2) L F R2 D2 R2 (F' B)",
+      "milliseconds": 10.071,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "BDBUURFDRBULBRFBBURLDUFLRBDFULFDDLFLRLDRLFDDUURURBBFLF",
+      "solution": "L' B L' F' L' D' (F' B') (U D') (F B) U' B2 L (U2 D2) L D2 (R L2) D2",
+      "milliseconds": 10.067,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "ULDDUBDUUFRRBRFRUBLLLRFUULDLDBUDRURDBBFDLFFFBFBRLBFLDR",
+      "solution": "(R L) U2 (R L) B2 (R L') F2 D2 B' U R' U (F' B') (U' D) (F' B') (U D) B",
+      "milliseconds": 10.068,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "UUDBURBLRDFLDRLUFBDDFUFRDLLLFFBDDFBLBDRBLFRRFBRRUBLUUU",
+      "solution": "(U2 D) L2 D' (R2 L2) F2 D' R' (F2 B') L' (U' D') (F2 B') R B' L'",
+      "milliseconds": 10.068,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "URULUBUUDRUFFRBULFLRBDFDBFRLUBBDBRDLFFBULLFRDRFLDBLDRD",
+      "solution": "(R2 L2) B2 D2 (R' L') U2 R' F' U R' (F' B) R F R (F' B) D",
+      "milliseconds": 10.068,
+      "axqt_length": 19,
+      "verified": true
+    },
+    {
+      "facelets": "BDDUULLFLDURFRDUBBBRBDFULFFFLRDDLFRRRBUULFUBDFLURBRDBL",
+      "solution": "(R L') (F' B') R (F' B') R' F D' (F B) U' R' D' B (R2 L2) F2 U2 R2 B",
+      "milliseconds": 10.067,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "LFUBULRDFUURRRRDULBLRDFURBLDLBUDBDDFBRDFLBFFFBRUDBLUFL",
+      "solution": "U' B' (U D) B (U' D) R (U' D') (R L') D F' (U D) (F2 B2) L B2 L' (F2 B2) L'",
+      "milliseconds": 10.062,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "RULUUFDUURUDDRDURLBLFBFFRDLDRFBDBULUBRLRLLRDFFBDLBFBFB",
+      "solution": "U' (F B') D' (F B) (U' D) F R' U' F R' D' F (U2 D2) B' U2 (F B2)",
+      "milliseconds": 10.065,
+      "axqt_length": 19,
+      "verified": true
+    },
+    {
+      "facelets": "BFLFULDRBUUDBRDUUDFULBFDUFLRUFRDBRDLRLRBLLDDFFRULBRBFB",
+      "solution": "L U (R' L) B U L' (F' B) L F U' (F2 B2) U' L2 D L2 F2 U",
+      "milliseconds": 10.064,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "DLDUURLBFUFBRRLFDBDURBFDBFURDLLDLDULLFBRLDRUURFFBBBURF",
+      "solution": "U B2 D B2 (R2 L2) (U' D) L' (F B') D (R L) (F B') U (R L) D' F U' (R L) U",
+      "milliseconds": 10.067,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "DRUBUFURBLULBRDULLRUDUFDDURRLBDDDDRUFLFLLBFRBFFRFBFBBL",
+      "solution": "(F2 B2) R2 U' R2 U' (F2 B2) (U D') R' B' (U D') (R L) U (R L') B L' D' F (U D')",
+      "milliseconds": 10.067,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "BRDBULRULUDFRRBUFLDBFFFDUUFBLRFDUDBBULFLLRBDRLULDBFDRR",
+      "solution": "F (U D') (F B2) U (R' L') (U D) (F' B) L (U' D') (F B) U' (R2 L2) U2 F' R2 (F' B')",
+      "milliseconds": 10.07,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "DUBDUULRFURRDRUDFRBBRLFFFURLFFFDRDDBLBURLBLLUDBFLBDULB",
+      "solution": "(R' L) (U D) B L' (F' B) (U D) L' (F' B) R F D' (R2 L2) (F' B') (R2 L2) F' R2 (F' B')",
+      "milliseconds": 10.044,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "UUBUULUFLUFDRRBFBDBUFDFFDBDLRRUDDRDBLRRRLLULFLBBLBDRFF",
+      "solution": "(F' B') D2 F L2 (F' B2) (R2 L2) F (U' D') L (U' D) F' R' D' R D' F D",
+      "milliseconds": 10.071,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "LURFULBBFLFBBRFFLRUUURFLLDRDBUDDDBUFFRLDLBRFBURDUBRDLD",
+      "solution": "(R2 L2) B D2 L2 F (U2 D2) (F' B') U (R' L) D L' (U' D') (F' B') L' F (U D) (R' L') F'",
+      "milliseconds": 10.069,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "BRFLUUDBLDBRDRURRRRDBDFLFLFLBDFDBDRBUUBRLFFLUUULFBDUFL",
+      "solution": "B' D R' (U D) B' (R L') F' (U' D) F' (U D') (F B) (U D') L2 U (F2 B2) (U D)",
+      "milliseconds": 10.065,
+      "axqt_length": 18,
+      "verified": true
+    },
+    {
+      "facelets": "LUBDUBDLRFDLDRURFURUUBFFFDFDRDRDLRFLDLBLLRBFLUBBRBBFUU",
+      "solution": "R U (F B') R' (F B) (U D') (R L) D F' D' R' B (R' L) F2 R2 (F2 B2) R",
+      "milliseconds": 10.142,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "UDBRULURRBFDBRFBURFFDUFLDLLLDUUDFRRFRULRLBBLFLBFDBDDBU",
+      "solution": "L' (U' D) R' U2 (R' L) (U D) (R L') B' (U D') R' F' L2 (F' B) L2 F' L2",
+      "milliseconds": 10.155,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "LLDRUBBFFRUBFRFFULRLDDFUDBRBLURDRLBFFBULLFUDLRDDRBUUDB",
+      "solution": "D R2 F' U L D' (R' L') F L B' (U D') B2 (U' D) (F2 B2) U L2",
+      "milliseconds": 10.107,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "ULRDUFBLDBLURRDFRBDBLLFDDBDLURFDURFLFBRBLDBRFFULFBRUUU",
+      "solution": "F R2 F' U2 (F B') D2 (R L) (F2 B') (U D) F U L' (F' B) (U D') R D'",
+      "milliseconds": 10.073,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "UDBBUUDURFFLDRBDFBLRUDFBLDRDLFUDLBLRFUFRLFULBURLRBFDBR",
+      "solution": "L' (U' D') (F' B) D' (R' L) F (R' L) F' U B' (R' L) U2 R2 F D2 F",
+      "milliseconds": 10.086,
+      "axqt_length": 19,
+      "verified": true
+    },
+    {
+      "facelets": "LUUDULRFUBULDRBBRUFLRFFFDBRBRDLDUFLBFRUULRDDLFBDDBFLBR",
+      "solution": "(F' B') (U2 D2) F' (U2 D2) F2 U' B' U' (F' B') (R' L') (U' D') R F' (R' L) (U D') R' B",
+      "milliseconds": 10.078,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "BDURUDURUFFBURBLRDRFLUFRDFBRLDLDDRFFRBFLLLFDBLBUUBBLUD",
+      "solution": "R' D2 R' U2 (R' L') (F2 B2) R' U' (R L) (F' B) (R L') F L' U' (F' B') R (U' D)",
+      "milliseconds": 10.066,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "LDUUUBFRFDDBURFBURRDLDFLLFUDLRBDBFLDURDRLFRRBLLFUBFBBU",
+      "solution": "R' (F2 B2) R B2 R F2 (R' L') (F' B) U B D F2 R' B (U D') R (U' D)",
+      "milliseconds": 10.062,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "FRBRULBUURDDFRBDLDULFUFRFDBDRRDDFRBRLULULBBFLLBULBFFDU",
+      "solution": "L (U' D) R D' (F' B') (R' L) B' (R2 L2) B' R' (U D') (R' L) D2 (R2 L) (U2 D2)",
+      "milliseconds": 10.062,
+      "axqt_length": 19,
+      "verified": true
+    },
+    {
+      "facelets": "RBDUUDFFULBFURDDBURUBLFRLRLUBBFDLBRFBLDLLFUDFLUDRBDRFR",
+      "solution": "B (R2 L2) F' (R2 L2) (F' B') D2 B D' F R' (U D') (R L) B R' (F' B') (U' D) R B'",
+      "milliseconds": 10.077,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "LURLULUUFDFFURDFLRLRLRFFRRRBBUDDUDLBUDBRLFLFDDBFBBDUBB",
+      "solution": "(U2 D2) F U2 B' L2 B2 (U D) R' D (R L') F (U' D') (F B) R' (F B) R'",
+      "milliseconds": 10.067,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "FRDRUFRDBLRFFRDLUBDBDRFLFUULLBBDFRBRUBFLLDBUULURFBDDLU",
+      "solution": "R B (U' D) L' F D (R' L') B U R' D' R2 F' L2 B R2 U2 B'",
+      "milliseconds": 10.149,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "LBRUULBFLFDFBRFLFLRDDLFRFBFULUBDUDRBBLUULFBURDDURBRDDR",
+      "solution": "D2 L' F2 D2 (R L) (U D') L' F' (R' L) (U' D') L D R B (R L') (F B') R'",
+      "milliseconds": 10.064,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "LDDDUDDRULFRLRUDLDBFBUFUUUBBRRRDBUFFULLBLFFBRFRFBBDLLR",
+      "solution": "L' D F' U (R' L') (U' D') R' (U' D) (R' L') D' B L B2 L U2 L' U2",
+      "milliseconds": 10.068,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "LFBUUBLBBLDRLRURRDBRDDFURRBFFULDUFLRUBUFLRLDUDLFFBDFBD",
+      "solution": "U (R2 L2) (U D') (R2 L2) U F' L (U' D') F' (R L) (U' D) R' (F' B) (R' L) F' (U D')",
+      "milliseconds": 10.067,
+      "axqt_length": 18,
+      "verified": true
+    },
+    {
+      "facelets": "RRUBURDBRFDBLRLLBULLURFFFDBRLDDDUUFRBRFULFLBDLUDUBFBDF",
+      "solution": "L (U2 D2) R F2 U2 (R L') D2 F R' (U' D) B' U (R L) (F' B') D (R L') (U D')",
+      "milliseconds": 10.067,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "LBDLUULLDFBLRRFDUUBURDFDURBFFRDDRUBFFFUDLLRBLBRDUBFRLB",
+      "solution": "(U' D2) R2 U B2 (U' D2) B' (U D) F' U R (U D') L (U D) R' (F' B) R' D",
+      "milliseconds": 10.139,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "LLUUURRBBRFLBRRRFFBDUDFUUUFLFDFDLDDRDLDRLLFDBFBBUBBURL",
+      "solution": "R2 F2 U R2 U B2 (U D) R' (F' B') (R' L') (U D) B (R' L') B (R' L) (U D') F L",
+      "milliseconds": 10.075,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "UBULUDDLBDBBBRLFDLFFRRFRUFLRDDUDRRFBFDRULFBLFLULBBRDUU",
+      "solution": "(R' L') F' L (F' B') L U R (U' D) R F U' B' R2 U2 F' U2 B' D2",
+      "milliseconds": 10.068,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "URBLUBFBRBLUDRBBLFURDDFRUFDLULUDFFDDFDRULBLRBRFLUBLRFD",
+      "solution": "U L' D' R' (F' B') (U D') F (R2 L) (U' D) B' R' (F2 B2) D' (R2 L2) (U' D') R2 U",
+      "milliseconds": 10.066,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "DBUUURBDDRFRRRBLFRULBRFDLFBUDDLDUUBFLRLLLBFFFBUFDBUDLR",
+      "solution": "D (F2 B2) D' B2 L2 B2 (U' D') (R' L') (F B') R' B' D' (R' L') U F L F'",
+      "milliseconds": 10.09,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "ULFUUURBDRLDRRBFDDUDBRFDDUUBBLRDFRLFLFBRLBUFLRFBLBULDF",
+      "solution": "D2 (R2 L2) F2 (U2 D') B (R L) D' (F B) D' (R L') (U' D) (R' L2) (U' D) L U",
+      "milliseconds": 10.077,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "UDDRUFRLLBRRDRURLLUFULFLLFDUUBDDUDUBRDBBLBFBFFFFRBRDBL",
+      "solution": "L' U F' R (U D) L D' B (U' D) (R' L) (F' B') L B2 (R' L') (F2 B2) R' F2 L",
+      "milliseconds": 10.065,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "BRBUULLRDFURBRDUFLFBRFFDFLBUBLFDLDUFRRDFLDLRRDDULBUUBB",
+      "solution": "B D' B R' D (F B') D L' F U L (F B') D2 (F B') U2 L2 (F' B')",
+      "milliseconds": 10.072,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "DURDUURLURFDLRLBRUUFFRFURRDDDLLDULBBLBBDLFFBFBBFDBFLRU",
+      "solution": "R (F' B') (R L') B R B' D F' D' L' D R (U2 D2) (R2 L) F2 (R2 L)",
+      "milliseconds": 10.077,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "BLDRURBRFLBRFRFDLLLDULFDFUBUFRLDBBDDUUDBLDUURFFLRBUFBR",
+      "solution": "U' F' (R2 L') (U' D) R F U (F B) D B2 (R L') F2 (R L) (U2 D2) R B2 (R L)",
+      "milliseconds": 10.076,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "FUUDURLDULFFDRURLRFBBUFRBDBLFUBDBLUDRLDLLLFRDRRDBBFBFU",
+      "solution": "(F' B') (R' L') U' B R' B' U' B' (R' L) (F B) U (R' L) B2 L' (U2 D2) L'",
+      "milliseconds": 10.123,
+      "axqt_length": 18,
+      "verified": true
+    },
+    {
+      "facelets": "RLUDURDDDFDLFRUURRBBRFFDFUFDLRBDBUFBBLLLLUBULFFDRBBURL",
+      "solution": "(F B') D L' (F' B') R' (F B) D' (F' B) R' (F' B) R (F B) D2 R2 (F B') R2 B'",
+      "milliseconds": 10.159,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "BBLLURUDRDUBRRURBFFRFDFFURDLBBFDDUBLRULFLLFDBDLUFBLDUR",
+      "solution": "D2 (F2 B2) L D2 L F2 (R L) F' (U D) (F B) R U' F (U D) L' (U D) L'",
+      "milliseconds": 10.099,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "LBFLUUDFDRRRRRUUBUFRBUFDBLRLDBDDDLULFBRLLBUFDURDLBFFFB",
+      "solution": "(F B') D (F' B') R (F' B') D (R L) F (U' D') (F' B') R U L2 U' F2 (U D2) B2",
+      "milliseconds": 10.071,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "RDLLUDBDBRRBFRBBDFDLUBFUFFLURULDFFBLDURRLLUFRDBFRBUDUL",
+      "solution": "D' (R' L) (U' D) R F D F' (R L') D' (R' L') B D L2 D F2 D R2",
+      "milliseconds": 10.07,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "DUUUURUDDRBRFRRFBRLLBFFDFUUULLLDDDLFLBBFLULBRBRFDBRDFB",
+      "solution": "R F' (U' D') (F B) U' R' (F B) (R L) (U D') L' F' D' L' B2 L' D2 L (U2 D2) L",
+      "milliseconds": 10.156,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "BRFUUFBLLFUUURDBDLRFDBFBRURDRDBDRUDBULUDLLFRFLFLBBFDLR",
+      "solution": "U L' F (U' D') B' (R L') (U D') B' D' B (R L) U' L2 U R2 (U D) F2 (U' D)",
+      "milliseconds": 10.078,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "URBDUDLLUFLUBRBRFFDBLUFDUFFRLDRDURDLLRBLLRDBFRFBUBUDFB",
+      "solution": "(F' B') (U D) F' R D F (U D) B U L' U2 L2 D' L2 (F2 B2) (U' D')",
+      "milliseconds": 10.126,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "DRLDUFFBBRDFFRBURDRLULFLFRBUBLLDULBFRRDFLUBDRUFBUBULDD",
+      "solution": "(R2 L2) B' D2 (R2 L2) F2 D2 F' (R' L) F' (U D) L (U' D') (F' B') D (F B) U'",
+      "milliseconds": 10.075,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "BRURUBUUBLLRBRLFLLFFDRFUDLLFDDRDUFFUDULDLDRBRBFRFBBBDU",
+      "solution": "U2 L' (F2 B2) U2 L B2 L F' (R' L') B L U' L (F B') R (U D)",
+      "milliseconds": 10.153,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "LBFBUULDBRRLLRRBUFUBUFFDDRDRDLLDFULDBUFFLLFBBDRUFBDRUR",
+      "solution": "D2 (F' B') R2 (F B) U2 (F' B) U2 F' U F U R U' B' (R L') (F B') D B'",
+      "milliseconds": 10.146,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "LULFUDRRBRFFRRBRDBDUUBFDFRDUBBLDLFDLDRFULULFRULBLBFUBD",
+      "solution": "R2 F2 R2 B2 L F R F2 L (U' D) L' D' (R L') (F' B') D'",
+      "milliseconds": 10.068,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "DURRUFUBBLRFDRUUDLRUDLFRFBBDLLDDBBUFRBFFLDUFLDLBRBLUFR",
+      "solution": "F2 R D2 L' B2 R B2 (R L) D L F (U D') (F2 B) (R L) B2 L",
+      "milliseconds": 10.069,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "RUURUFBRFUDBBRFBDRDBRUFDLUDFRLBDLFBFUDRFLFULDLLBRBLDUL",
+      "solution": "(F' B') D2 F L2 (U2 D2) B (U' D) (F' B) (R L) D' B' (R L) (F B') (R' L) D F' (R' L)",
+      "milliseconds": 10.068,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "BDLUUUFDDFRDBRLBRDUFRFFUUBDFRLBDFRLBULRDLUBLLFRLFBBRDU",
+      "solution": "(U' D2) L2 U (R2 L2) D (F' B) U R' B' (U' D) (F' B) U (R' L) U (R' L') U",
+      "milliseconds": 10.152,
+      "axqt_length": 19,
+      "verified": true
+    },
+    {
+      "facelets": "FURBUFDURDRDRRFLBLLLFDFDBBFRDULDULDUURFFLFBBUBRRLBUBLD",
+      "solution": "(U D) F R (U' D) R' (F' B) (U D') R (U D) F' D R' B2 D2 (R' L') B2 (R' L2)",
+      "milliseconds": 10.142,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "DBUFUDFBLDRRFRLFBUDUBRFUUUDRRRUDDULBRDLFLFLLFBRBBBLLDF",
+      "solution": "(R2 L2) F' L2 B U2 (F B) (R2 L2) F' L B (R' L') D R D' (R L') (U' D) (R L) (F B)",
+      "milliseconds": 10.072,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "FFFBUBBBLBDLRRUURDLRUBFUBDLRFFLDDFLBULDLLUDFUDRRFBDRUR",
+      "solution": "(F B) U R (U D') (F' B') (U D) R U' (F B') (R L') F' L2 (U2 D2) F' U2 (F B) (R2 L2) (F' B)",
+      "milliseconds": 10.111,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "FURRURUBFDDBLRLFDLLDLFFURLUFBLUDFBFBRBBFLURBUURDDBRDLD",
+      "solution": "(R' L2) U2 R' B2 R2 D' B L2 D' L' (U' D) F' (R' L') B' (R L)",
+      "milliseconds": 10.076,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "LRBLURLFLBDRFRDFDRDLUDFUDFRLRUUDLDUBUBBLLBRRFDBFFBUUBF",
+      "solution": "B' (R L2) F' L D' B' (U D) (R L) D2 L B2 U2 R' U2 R'",
+      "milliseconds": 10.15,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "LUBRUBULBLUUURDRLLFFDBFFRFDFRBDDDRRUFULDLLFFURLDBBRBBD",
+      "solution": "(R L') (F' B2) R (U2 D) L D2 L (F B) L F2 L' F2 (U2 D2) (R L')",
+      "milliseconds": 10.075,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "DBRLUBUFDLUULRFDFLBRFRFDLFBULRBDDBDUFURULBDDFFLRUBRBRL",
+      "solution": "(U2 D2) R (U2 D2) F2 (R' L') D (R2 L') (F2 B') R' (F B) U' (F' B) R' F R",
+      "milliseconds": 10.141,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "RFFLUFRDUFLRBRRBLDURLUFDDURLRDDDBURLDUBBLFBLFUDFBBUBFL",
+      "solution": "(F B') D R' (F B) L' (F B') (U' D) B (R' L') F' L B R2 B (R2 L2) F (R2 L2)",
+      "milliseconds": 10.16,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "LDUUUFUURBDFLRBRRDBLDRFDLFFULDDDBBFLFRRLLFLRFRBDUBBBUU",
+      "solution": "(R' L') U2 (R' L) (F2 B2) (R' L') B' U' (R2 L) D' F (U' D') F' L' F",
+      "milliseconds": 10.074,
+      "axqt_length": 17,
+      "verified": true
+    },
+    {
+      "facelets": "RDBRUUDUUBBDFRUFBDLLRFFLFBUUDLRDRBUBDDFLLDLFRLLFRBBRFU",
+      "solution": "D (R L) (F' B) R D F D' (R' L') (U D) (R' L') F L U2 F2 U2 R",
+      "milliseconds": 10.173,
+      "axqt_length": 19,
+      "verified": true
+    },
+    {
+      "facelets": "FRFUUDBDRUBRBRUULBDLBRFURDBDFLDDFLBDLFRLLFDRFUBURBULLF",
+      "solution": "R' U F' (U' D) B' R' (F B') (U' D') F' (U D') F R F2 (R L') F2 (R' L')",
+      "milliseconds": 10.106,
+      "axqt_length": 18,
+      "verified": true
+    },
+    {
+      "facelets": "BDBUUURBRULRDRLUBDDRBDFLFBFLURRDDFULURFLLFLFUDRLFBBBFD",
+      "solution": "U' B2 (U D2) L2 (F2 B2) (U' D') F' (U' D') R (U' D) R F' D' F (U D') R' U'",
+      "milliseconds": 10.075,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "DFRBURBUBUBBLRFLDFLFLRFUFLFRDUUDFRBRLUDLLDDRDULFRBBUDB",
+      "solution": "U' R2 D' R2 F2 (U' D) B (U2 D') (R L') U' B2 D' (R' L) (U D) B' D'",
+      "milliseconds": 10.075,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "BLLBULFLRFUBFRUUDRRDUDFDFRBLFLUDBLFDRRDULRDRUDBUBBFBLF",
+      "solution": "(R L) B2 (R L) U2 L (F2 B2) (R' L') D' B (R' L') D' R' B2 L U' (F B) (R' L')",
+      "milliseconds": 10.074,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "DBURULDFLDFRLRBUDURDBRFUDFFFURRDBURBLBBDLFLDRBLFUBLLUF",
+      "solution": "R F2 U2 F2 D2 (R2 L') U B' U (R L') U (F' B) (U' D') B' D R D'",
+      "milliseconds": 10.034,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "UFUDUDFFRBBRRRBBBLLUDFFULLDBULDDUDFDRLUBLRRRUBLFRBLFDF",
+      "solution": "R2 U2 R2 (F B) R2 F' D' L D' F (R' L) F' (R' L') F' R (U D') (R L)",
+      "milliseconds": 10.072,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "DBUBUULRULRRFRLBFFUDBUFUFDDDFLRDLFBDRRFDLLRFLBLBDBBRUU",
+      "solution": "(F B) U (F B') U (F' B) (R' L') B D' L (U D') B R' B2 (U2 D2) (R' L2) D2 (R L')",
+      "milliseconds": 10.071,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "RLFFURUUBDBDRRDUFDRLRBFULLLDBFFDLLBFURFDLUUUBRDBRBFLDB",
+      "solution": "L B2 L' F2 R U2 (R L') U B' L B' D' R B (R' L2) (F' B) R2",
+      "milliseconds": 10.086,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "BDRBUUUBFLBDLRFRFLRDUUFBUUFLFDLDRLFBRRFRLLDDBBRUDBUDLF",
+      "solution": "(U' D) B2 D' (R2 L2) (U D) (F' B') R' (F B) U (F2 B') U' (R' L') U' B' (U' D')",
+      "milliseconds": 10.192,
+      "axqt_length": 18,
+      "verified": true
+    },
+    {
+      "facelets": "FULDUBDLFRLURRUBFLBDDFFUFUULBRFDLRBDURLDLRDDUBFRLBBFRB",
+      "solution": "R' (F2 B2) L F2 L (F2 B2) R F2 R' U (F B) D' L' (U' D') R (U D) B (U D)",
+      "milliseconds": 10.105,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "LLRBUBLFDRUFLRDDDRDRBFFFLLFUDLRDBUBUBLBRLURDFDUUFBUFRB",
+      "solution": "R' (F' B') (R2 L) B (R L') (U' D) L (U D) L F' R2 D2 L2 (F' B') D2 F'",
+      "milliseconds": 10.072,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "RFBRUFUDLDLRRRRUFRRLBFFBLBBUDLLDRLLFUUFBLDDUFDUBDBUDBF",
+      "solution": "(F' B') L2 F' (U2 D2) L2 F' (R2 L2) B' L' F' (U2 D) (R L) D' R' (F B) (R L) (U' D')",
+      "milliseconds": 10.069,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "UBFRUUDDBRBRURUUDRFFUFFRBBLLDFLDLDRDLBRFLUFFDULBLBRBDL",
+      "solution": "L' F2 L U2 (F2 B2) L (F B) U' B' L' U (R' L) U' (F B') R (U D) (F B)",
+      "milliseconds": 10.07,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "BLRDULFDLBBUFRURRRDFURFUFDDLLBUDFRBFLRLLLBBBUFUDRBFDDU",
+      "solution": "(R' L') B' U B' (U' D') F' (R L') (F B) (R' L) (U D') F' D B2 D' (F2 B2) L2 F2",
+      "milliseconds": 10.067,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "FDDFUBRUBUDBBRDBFFUBLBFLDLDFULUDLLRLURBDLRFFRRRRFBLDUU",
+      "solution": "U2 B R2 (F2 B) D2 (R2 L2) B' L' (F B') (U D) F' (U D2) R' (F B2)",
+      "milliseconds": 10.205,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "BLFLUUURRFBUDRFBRRLUUUFFRRDDDLRDFLBDRBBLLLDBFLDUUBFBDF",
+      "solution": "F (R L) D' R' B (R' L') F' L F' (R' L) D' (R' L') B2 R' U2 L U2 (R L)",
+      "milliseconds": 10.175,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "FDRLUDUURUBUFRLDDLLBBBFRBLRDBFUDFBDDLFBULRDRRFLUUBFFRL",
+      "solution": "F' (R L') (F' B') R' U' L' (U' D') (R L') (F B') L' U (F B) L2 (F B) (U2 D2) F' (R2 L2) (F' B')",
+      "milliseconds": 10.111,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "DUBRUBFLLBLUFRUBDLLFULFRFDRULDBDBFRBFUUFLULRRRFRBBDDDD",
+      "solution": "F (U2 D2) F D2 R2 U2 L (F' B) (U' D') F' (R L) D' F' (R' L') (U' D') (R L') F",
+      "milliseconds": 10.075,
+      "axqt_length": 21,
+      "verified": true
+    },
+    {
+      "facelets": "FUDDUFLBURLLDRRRDUBUFFFLRRFBFDUDBLLRDRUDLUFLDBRLBBFBBU",
+      "solution": "(R L) (F' B) R (F B') (R' L) (F B) D B R' F2 (R2 L2) U' (R2 L2) D' R2 D",
+      "milliseconds": 10.075,
+      "axqt_length": 20,
+      "verified": true
+    },
+    {
+      "facelets": "DRRBUBURBDUBRRLLFDFDRLFBFFBUUDLDDUBFFDLRLFBURUURDBFLLL",
+      "solution": "(F' B) (R L') D B' R D R2 F' D F2 R2 (U D') R2 (U D) R2 F2",
+      "milliseconds": 10.107,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "LDLBUDFRRDFBRRUBLUDDFLFBBRRRFDUDFUUFUULBLBBLUDLFFBDRRL",
+      "solution": "(F2 B2) (R L') (F' B') (U' D) L' B' (U D) R' (F B) R U2 R' B2 D2 (R L) B2 R",
+      "milliseconds": 10.071,
+      "axqt_length": 22,
+      "verified": true
+    },
+    {
+      "facelets": "DDBFUULLBRBDRRUURRFBURFUFDBUBLLDDLFDFUDRLBFDRLFRLBFBLU",
+      "solution": "(F B) D2 F D2 F U L' B' (U D) F' (R' L') F' L F (U D')",
+      "milliseconds": 10.079,
+      "axqt_length": 17,
+      "verified": true
+    }
+  ]
+}

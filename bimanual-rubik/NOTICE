@@ -1,0 +1,12 @@
+bimanual-rubik
+Copyright 2026 The bimanual-rubik authors
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This project bundles third-party models, each under its own license:
+
+- src/bimanual_rubik/assets/allegro: Allegro Hand V3 MJCF description, from MuJoCo
+  Menagerie. Copyright (c) 2016, SimLab. BSD 2-Clause License
+  (src/bimanual_rubik/assets/allegro/LICENSE).
+- src/bimanual_rubik/assets/cube: 3x3x3 cube model by Kevin Zakka, from MuJoCo
+  Menagerie (https://github.com/kevinzakka/mujoco_cube). Apache License 2.0
+  (src/bimanual_rubik/assets/cube/LICENSE).

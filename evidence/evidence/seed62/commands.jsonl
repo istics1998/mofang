@@ -1,0 +1,93 @@
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 4.16}
+{"command": "D", "success": true, "steps": 320, "why": [], "elapsed_seconds": 5.38}
+{"command": "D", "success": true, "steps": 320, "why": [], "elapsed_seconds": 6.61}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 7.66}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 8.77}
+{"command": "U", "success": true, "steps": 245, "why": [], "elapsed_seconds": 9.85}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 10.95}
+{"command": "D", "success": true, "steps": 320, "why": [], "elapsed_seconds": 12.1}
+{"command": "D", "success": true, "steps": 320, "why": [], "elapsed_seconds": 13.29}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 14.72}
+{"command": "U'", "success": true, "steps": 245, "why": [], "elapsed_seconds": 15.53}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 16.63}
+{"command": "R", "success": true, "steps": 235, "why": [], "elapsed_seconds": 17.38}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 18.59}
+{"command": "R", "success": true, "steps": 235, "why": [], "elapsed_seconds": 19.27}
+{"command": "D", "success": true, "steps": 320, "why": [], "elapsed_seconds": 20.4}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 21.55}
+{"command": "R", "success": true, "steps": 235, "why": [], "elapsed_seconds": 22.39}
+{"command": "U", "success": true, "steps": 245, "why": [], "elapsed_seconds": 23.36}
+{"command": "U", "success": true, "steps": 245, "why": [], "elapsed_seconds": 24.28}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 25.45}
+{"command": "D", "success": true, "steps": 320, "why": [], "elapsed_seconds": 26.62}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 27.94}
+{"command": "D'", "success": true, "steps": 320, "why": [], "elapsed_seconds": 28.85}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 29.92}
+{"command": "R", "success": true, "steps": 235, "why": [], "elapsed_seconds": 30.83}
+{"command": "U", "success": true, "steps": 245, "why": [], "elapsed_seconds": 31.77}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 32.82}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 33.98}
+{"command": "R", "success": true, "steps": 235, "why": [], "elapsed_seconds": 34.92}
+{"command": "D", "success": true, "steps": 320, "why": [], "elapsed_seconds": 36.09}
+{"command": "D", "success": false, "steps": 0, "why": ["cannot start"], "elapsed_seconds": 87.79}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 88.89}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 89.82}
+{"command": "R", "success": true, "steps": 235, "why": [], "elapsed_seconds": 90.56}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 91.57}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 92.23}
+{"command": "D", "success": true, "steps": 320, "why": [], "elapsed_seconds": 93.18}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 93.8}
+{"command": "U'", "success": true, "steps": 245, "why": [], "elapsed_seconds": 94.4}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 95.02}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 96.01}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 96.59}
+{"command": "U'", "success": true, "steps": 245, "why": [], "elapsed_seconds": 97.14}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 97.75}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 98.57}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 99.22}
+{"command": "U'", "success": true, "steps": 245, "why": [], "elapsed_seconds": 99.8}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 100.41}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 101.19}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 101.84}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 102.61}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 103.25}
+{"command": "D", "success": true, "steps": 320, "why": [], "elapsed_seconds": 104.18}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 104.81}
+{"command": "D", "success": true, "steps": 320, "why": [], "elapsed_seconds": 105.79}
+{"command": "R", "success": true, "steps": 235, "why": [], "elapsed_seconds": 106.45}
+{"command": "U", "success": true, "steps": 245, "why": [], "elapsed_seconds": 107.25}
+{"command": "U", "success": true, "steps": 245, "why": [], "elapsed_seconds": 108.1}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 109.03}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 109.69}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 110.53}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 111.18}
+{"command": "D", "success": true, "steps": 320, "why": [], "elapsed_seconds": 112.15}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 112.78}
+{"command": "D", "success": true, "steps": 320, "why": [], "elapsed_seconds": 113.76}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 114.44}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 115.33}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 115.92}
+{"command": "D", "success": false, "steps": 320, "why": ["cube turned"], "elapsed_seconds": 117.28}
+{"command": "D", "success": true, "steps": 320, "why": [], "elapsed_seconds": 118.32}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 118.96}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 119.98}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 120.59}
+{"command": "U", "success": true, "steps": 245, "why": [], "elapsed_seconds": 121.21}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 122.02}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 122.6}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 123.32}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 123.95}
+{"command": "D", "success": true, "steps": 320, "why": [], "elapsed_seconds": 124.88}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 125.49}
+{"command": "D", "success": true, "steps": 320, "why": [], "elapsed_seconds": 126.45}
+{"command": "R", "success": true, "steps": 235, "why": [], "elapsed_seconds": 127.1}
+{"command": "U", "success": true, "steps": 245, "why": [], "elapsed_seconds": 127.85}
+{"command": "U", "success": true, "steps": 245, "why": [], "elapsed_seconds": 128.66}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 129.6}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 130.24}
+{"command": "D", "success": true, "steps": 320, "why": [], "elapsed_seconds": 131.17}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 131.81}
+{"command": "T", "success": true, "steps": 450, "why": [], "elapsed_seconds": 132.8}
+{"command": "R", "success": false, "steps": 235, "why": ["not ready"], "elapsed_seconds": 133.37}
+{"command": "U", "success": true, "steps": 245, "why": [], "elapsed_seconds": 134.01}
+{"command": "U", "success": true, "steps": 245, "why": [], "elapsed_seconds": 134.67}

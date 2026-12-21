@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+/runs/
+/out/
+*.mp4
+*.gif
+!/docs/*.gif
+/.pages-site/
+/.wrangler/
